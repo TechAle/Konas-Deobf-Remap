@@ -1,18 +1,19 @@
 ---
 name: Konas Deobf Remap
 tagline: Un client offuscato, riportato a codice leggibile
-description: Progetto collaborativo di reverse engineering, con il client Konas decompilato da tre decompilatori, rimappato sulle mapping di Minecraft e rinominato a mano, file per file. 1.636 file e 152.000 righe, con il mio contributo sui moduli di combattimento.
-highlight: Deobfuscamento e remap manuale
+description: Reverse engineering collaborativo su un client offuscato, 1.636 file e 152.000 righe decompilate con tre strumenti, rimappate sulle mapping di Minecraft e rinominate a mano. Il mio contributo è sui moduli di combattimento.
+highlight: 152.000 righe · 3 decompilatori · remap
 stack:
-  - Java
-  - Gradle
-languages: [Java]
+  linguaggi: [Java]
+  devops: [Gradle]
 types: [tool, reverse-engineering]
-priority: 4
+priority: 5
 status: finished
 start_date: 2021-10
 end_date: 2021-10
 ---
+
+Un client Minecraft offuscato riportato a codice leggibile, un file alla volta, con il lavoro condiviso su un fork.
 
 ## Contesto
 
@@ -51,6 +52,6 @@ Il lavoro è collettivo: il README accredita Gopro336, ybeu, mrnv e gli altri au
 
 ## Stato e limiti
 
-Progetto incompleto e non più mantenuto: **non è compilabile**, ed è dichiarato così nel README. Era materiale di studio, non un prodotto da rilasciare.
+Progetto chiuso: **non è compilabile**, ed è dichiarato così nel README. Era materiale di studio, non un prodotto da rilasciare.
 
 I limiti: una parte consistente del codice usa ancora nomi generici; il deobfuscamento e la maggior parte delle rinomine sono di altri autori, e i crediti sono nel README; e senza il client originale non c'è modo di verificare che un nome scelto sia davvero quello giusto.
